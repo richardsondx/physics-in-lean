@@ -66,7 +66,7 @@ Baseline: Mathlib v4.36.0. Signature lock: (p, q) = (pluses, minuses); Lorentzia
 | [lean-cosmology](https://github.com/richardsondx/lean-cosmology) | Cosmology: conformal time, distance duality, inflation | Tier 1 pilot done, 29 Nov 2026. 31 theorems, no axioms. Judge GAP on the fix-cycle envelope only, overrun accepted. |
 | [lean-condensed-matter](https://github.com/richardsondx/lean-condensed-matter) | Condensed matter: lattice, phonon chain, two-band model, BCS gap, Ising pair, Chern number | Tier 1 pilot done, 29 Nov 2026. 25 new theorems. |
 | [lean-standard-model](https://github.com/richardsondx/lean-standard-model) | Standard Model: gauge factors, Higgs, W and Z masses, photon, Yukawa masses, CKM matrix | Tier 1 pilot done, 29 Nov 2026. 66 theorems. |
-| Electromagnetism | Maxwell equations, potentials, gauge invariance, wave speed | Floor built in workspace. Judge decision open. No repo yet. |
+| [lean-electromagnetism](https://github.com/richardsondx/lean-electromagnetism) | Electromagnetism: Maxwell equations, potentials, gauge invariance, wave speed | Tier 1 pilot done, 29 Nov 2026. 9 theorems. |
 
 "Map" means a list of gaps. It is a plan, with no proof attached. "Statement" means a Lean statement file. It proves no result on its own. "Judge pass agreed" means an independent check of the files agreed with the claim.
 
@@ -97,7 +97,7 @@ Updated 29 Nov 2026.
 
 - Floor: 26 of 48. QM Tier 1 done 28 Nov 2026. Kerr wave decay files live on main.
 - Three repos went live 29 Nov 2026: lean-kerr-metric, lean-kerr-stability, lean-mass-gap.
-- Six Tier 1 pilot repos went live 29 Nov 2026: lean-classical-mechanics, lean-thermodynamics-statmech, lean-fluid-dynamics, lean-cosmology, lean-condensed-matter, lean-standard-model. Electromagnetism has no repo yet, judge decision open.
+- Seven Tier 1 pilot repos went live 29 Nov 2026: lean-classical-mechanics, lean-thermodynamics-statmech, lean-fluid-dynamics, lean-cosmology, lean-condensed-matter, lean-standard-model, lean-electromagnetism. No Tier 1 pilot is left without a repo.
 - Yang-Mills runs now. The statement compile is on attempt 4. The gauge track waits on compute. Three VM reboots killed compiles overnight.
 - Toolchains differ per repo today. QM, mass gap, and Kerr stability pin Lean v4.23.0. The floor tracks Mathlib v4.36.0. One shared toolchain is a next fix.
 - No code has gone upstream to Mathlib yet. That step comes later.
@@ -127,7 +127,7 @@ Physlib is broad. It digitalizes results from physics into Lean 4. This program 
 | 🟡 Fluid dynamics | Has Euler, Navier-Stokes, continuity | Tier 1 pilot done 29 Nov, 49 theorems |
 | 🟡 Cosmology | Has FLRW, Friedmann | Tier 1 pilot done 29 Nov, 31 theorems, no axioms |
 | 🟡 Condensed matter | Has band theory, crystal, tight binding | Tier 1 pilot done 29 Nov, 25 new theorems |
-| 🟡 Electromagnetism | Has field strength, plane waves | Floor built, judge open, no repo yet |
+| 🟡 Electromagnetism | Has field strength, plane waves | Tier 1 pilot done 29 Nov, 9 theorems |
 | 🟢 Standard Model, particle physics | Core strength | Tier 1 pilot done 29 Nov, 66 theorems |
 
 No Physlib PR is exactly one of the items above. The closest are #2093, #968, and the open gravitation library #2132. The Lorentzian metric PR is still open. The gravitation library is still open, in Alpha.
