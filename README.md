@@ -4,19 +4,38 @@
 
 # Physics in Lean
 
-Lean libraries for spacetime, curvature, and PDE. They build the layer Mathlib is missing. With that layer, we can state the great open problems of physics precisely.
+Physics in Lean puts physics into Lean 4. It builds the libraries physics needs. Lean checks every definition. It starts with the geometry layer Mathlib lacks. Then it states the great problems of mathematical physics that stand on that layer.
 
-Mathlib can describe smooth shapes and positive definite geometry. It cannot yet describe spacetime, where one direction behaves like time and three behave like space. It cannot yet state the Einstein equations, or the function spaces PDE proofs use on curved space.
+This repo holds the index only. It holds this README, the license, and the logo. No Lean code lives here. Each library lives in its own repo.
 
-Physics in Lean builds that missing layer, then the statements of the great problems that stand on it.
+## Where it sits
+
+| **UPSTREAM** · [Mathlib](https://github.com/leanprover-community/mathlib4) ↑ |
+| --- |
+| Mathlib gives the base: manifolds, analysis, and algebra. This program builds on that base. |
+| **THIS PROGRAM** |
+| The libraries below. The floor comes first. The rest state problems or build pilots. |
+| **ADJACENT** · [Physlib](https://github.com/leanprover-community/physlib) → · [CSLib](https://github.com/leanprover/cslib) → |
+| Physlib is the community physics library in Lean. CSLib is the community computer science library in Lean. This program is separate from both. It builds the Lorentzian geometry layer under the Einstein equations. |
+
+## What Lean has checked
+
+- The floor is at 26 of 48 checklist items. The audit lists 33 names Mathlib has, 9 it lacks, and 1 satellite.
+- The 2-sphere test checks scalar curvature equals 2 at one point of one chart. It uses coordinate parts. It is a first check, with no global manifold proof attached. ([SphereTest.lean](https://github.com/richardsondx/lean-geometry-pde/blob/main/lean-phase1/PseudoRiemannian/SphereTest.lean))
+- Quantum mechanics proves six theorems with no axioms. The six are prob_nonneg, unitary_preserves_normSq, expectation_conj, eigenvalue_weighted_conj, eigen_orthogonal_weighted, and evolve_normSq. They cover Born probabilities, unitary evolution, and Hermitian observables in finite dimensions.
+- Kerr wave decay states 13 theorems in Wave/DecayStatement-v07.lean. Lean exits 0. No sorry appears. Axioms stay inside the three allowed.
+- Wightman axioms and Osterwalder-Schrader axioms are stated. The mass gap is defined. No judge pass has agreed on those axioms yet. The only mass-gap judge DONE is 25 Nov 2026, on the two-state toy file MassGap.lean.
 
 ## Quickstart
 
-Try the floor library first. The QM pilot also has code today.
+Install Lean through elan first. See the Lean quickstart: https://lean-lang.org/lean4/doc/quickstart.html
+
+Try the floor library first:
 
 ```bash
 git clone https://github.com/richardsondx/lean-geometry-pde
 cd lean-geometry-pde/lean-phase1
+lake exe cache get
 lake build
 ```
 
@@ -30,40 +49,105 @@ It prints 33 `#check` results for names that exist, and 10 commented-out lines f
 
 Baseline: Mathlib v4.36.0. Signature lock: (p, q) = (pluses, minuses); Lorentzian (3, 1), Riemannian (n, 0).
 
-See it working: the 2-sphere test in [lean-geometry-pde](https://github.com/richardsondx/lean-geometry-pde) checks Ricci equals the metric and scalar curvature is 2. Lean verifies it. That repo has pictures, video, and interactive 3D.
-
 ## The libraries
 
 | Library | Scope | Status |
 | --- | --- | --- |
-| [lean-geometry-pde](https://github.com/richardsondx/lean-geometry-pde) | The floor: pseudo-Riemannian metrics and curvature for any signature, Sobolev spaces on manifolds, energy estimates for the wave equation | Active. 26 of 48 checklist items done. |
-| [lean-quantum-mechanics](https://github.com/richardsondx/lean-quantum-mechanics) | Quantum mechanics, Tier 1 pilot: abstract finite-dimensional floor, Hermitian observables, unitary evolution, Born probabilities, six theorems, no axioms | DONE Tier 1, 28 Nov 2026. Unbounded operators, hydrogen spectrum, and Mathlib integration stay open. |
-| [lean-kerr-wave-decay](https://github.com/richardsondx/lean-kerr-wave-decay) | Linear wave decay on Kerr and Schwarzschild black holes: energy estimates, Morawetz, redshift, trapping | Statement and gap map done. All 7 files live on main. |
-| [lean-kerr-metric](https://github.com/richardsondx/lean-kerr-metric) | Lists what Lean needs to build the Kerr metric in Lorentzian signature | Map done. Judge: DONE. |
-| [lean-kerr-stability](https://github.com/richardsondx/lean-kerr-stability) | States the nonlinear stability of Kerr black holes in Lean. The proof stays open. | Statement done. Judge: DONE. |
-| Yang-Mills and QFT | Gauge theory, Wightman and Osterwalder–Schrader axioms, sharing the lean-geometry-pde floor | Running now. A statement run plus 4 tracks: gauge theory on R^4, OS reconstruction, the phi4_3 gap, and PPhi2 construction. |
-| [lean-mass-gap](https://github.com/richardsondx/lean-mass-gap) | States the Yang-Mills mass gap and lists its gaps. The mass gap stays open. | Map and statement done. Judge: DONE. |
-| [PPhi2](https://github.com/richardsondx/mathematical-verification) | Builds the P(phi)_2 quantum field theory in Lean | Finite version proved. Full construction open. Lives in richardsondx/mathematical-verification. |
+| [lean-geometry-pde](https://github.com/richardsondx/lean-geometry-pde) | The floor: Lorentzian metrics and curvature, Sobolev spaces, wave energy estimates | Built in part. 26 of 48 done. |
+| [lean-quantum-mechanics](https://github.com/richardsondx/lean-quantum-mechanics) | Finite-dimensional quantum mechanics: Hermitian observables, unitary evolution, Born rule | Tier 1 pilot done, 28 Nov 2026. Six theorems, no axioms. |
+| [lean-kerr-wave-decay](https://github.com/richardsondx/lean-kerr-wave-decay) | Linear wave decay on Kerr and Schwarzschild black holes | Statement and gap map done. 13 theorems, exit 0. |
+| [lean-kerr-metric](https://github.com/richardsondx/lean-kerr-metric) | What Lean needs to build the Kerr metric | Map done. Judge pass agreed. |
+| [lean-kerr-stability](https://github.com/richardsondx/lean-kerr-stability) | The full Kerr stability statement | Statement done. Judge pass agreed. Proof open. |
+| [lean-mass-gap](https://github.com/richardsondx/lean-mass-gap) | The Yang-Mills mass gap statement and its gaps | Map and statement done. Judge pass agreed. Proof open. |
+| Yang-Mills and QFT | Gauge theory, Wightman and Osterwalder-Schrader axioms | Running now. No repo yet. PPhi2 is one track here. Its file is a finite 2-site model, Tier 0, in mathematical-verification 05-yang-mills-mass-gap/PPhi2.lean. Full construction open. |
+| Seven Tier 1 pilots | Electromagnetism, classical mechanics, thermodynamics, fluids, cosmology, condensed matter, Standard Model | Floors built in workspace. No repos yet. |
+
+"Map" means a list of gaps. It is a plan, with no proof attached. "Statement" means a Lean statement file. It proves no result on its own. "Judge pass agreed" means an independent check of the files agreed with the claim.
+
+## Order of work
+
+The floor comes first. Lorentzian metrics come next. Then the Einstein equations. Then the Kerr metric. Then linear wave decay. Then nonlinear stability. The mass gap needs gauge theory and the OS axioms first.
 
 ## The rules
 
 - Every item needs Lean exit 0, no sorry, and only three axioms: propext, Classical.choice, Quot.sound.
 - A definition with no theorem is a definition. We label a theorem about algebra as algebra.
-- We claim no proof unless Lean checks it. Each library's gap file lists every hypothesis with no Lean proof. For each one, it names the paper and theorem that prove it in mathematics. If no paper proves it, the file says `open`.
+- We claim no proof unless Lean checks it. Each gap file lists every hypothesis with no Lean proof. For each one, it names the paper and theorem that prove it in mathematics. If no paper proves it, the file says `open`.
+- AI tools draft the Lean code. Lean checks every claim. An independent judge pass checks each claim against the files. A human approves each push.
 
 ## What we do not claim
 
-The full Kerr stability proof and the Yang-Mills mass gap are open problems. This program builds the floor those proofs would stand on, and states the problems with their gaps named.
+The full Kerr stability proof and the Yang-Mills mass gap are open problems. This program builds the floor those proofs would stand on. It states the problems with their gaps named.
 
-The Kerr stability and mass gap rows above are statements and maps. They prove neither result.
+The Kerr stability and mass gap statements were written before the floor is complete. Their gap files name what is missing. They prove neither result.
 
-Quantum mechanics here is a Tier 1 pilot. It does not cover full QM. Unbounded operators, the hydrogen spectrum, and Mathlib integration stay open.
+Quantum mechanics here is a Tier 1 pilot. It covers finite-dimensional algebra only. Unbounded operators, the hydrogen spectrum, and Mathlib integration stay open.
 
-PPhi2 has only its finite version proved. The full construction stays open.
+PPhi2 has a finite 2-site model in Lean, rated Tier 0. The main construction statement is an empty conjunction, never filled in. The full construction stays open.
 
 ## Status
 
-Updated 29 Nov 2026. QM pilot done Tier 1, 28 Nov 2026. Each library tracks its own checklist; the floor is at 26 of 48 ([docs/CHECKLIST.md](https://github.com/richardsondx/lean-geometry-pde/blob/main/docs/CHECKLIST.md)). All 7 lean-kerr-wave-decay files are live on main. Yang-Mills is running now, with a statement run plus 4 tracks.
+Updated 29 Nov 2026.
+
+- Floor: 26 of 48. QM Tier 1 done 28 Nov 2026. Kerr wave decay files live on main.
+- Three repos went live 29 Nov 2026: lean-kerr-metric, lean-kerr-stability, lean-mass-gap.
+- Yang-Mills runs now. The statement compile is on attempt 4. The gauge track waits on compute. Three VM reboots killed compiles overnight.
+- Toolchains differ per repo today. QM, mass gap, and Kerr stability pin Lean v4.23.0. The floor tracks Mathlib v4.36.0. One shared toolchain is a next fix.
+- No code has gone upstream to Mathlib yet. That step comes later.
+
+## Prior work
+
+Physlib is the community physics library in Lean. Mathlib has manifolds and positive definite geometry. This program adds the Lorentzian layer those libraries lack. That layer covers metrics with a time direction, curvature for any signature, and the function spaces PDE proofs need. The quantum mechanics audit records what Mathlib and PhysLean already have for quantum mechanics.
+
+## What Physlib leaves open
+
+Physlib is broad. It digitalizes results from physics into Lean 4. This program does not repeat that work. It builds the layer Physlib lacks. Checked live 29 Nov 2026.
+
+🔴 Gap we build. 🟡 Same topic, different scope. 🟢 Physlib already covers it.
+
+| Area | Physlib | Physics in Lean |
+| --- | --- | --- |
+| 🔴 Lorentzian metrics and curvature | Open PR #968, not in main | Floor, 26 of 48 done |
+| 🔴 Sobolev spaces, wave energy | No folder in main | Floor, in progress |
+| 🔴 Einstein equations on Mathlib | No core file, FLRW in Alpha | Floor first, then statement |
+| 🔴 Kerr metric, wave decay, stability | No Kerr folder | Map done, 13 theorems, statement done |
+| 🔴 Yang-Mills mass gap | No statement | Map and statement done |
+| 🟡 Glimm-Jaffe and OS axioms | Axioms merged Nov 20, #2093 | OS axioms as assumed structures, toy work |
+| 🟡 PPhi2 construction | Axioms only, no construction | Finite 2-site model, Tier 0 |
+| 🟢 Finite QM, 6 theorems | Has QM, broader | Tier 1 pilot done 28 Nov |
+| 🟢 Standard Model, particle physics | Core strength | No work here |
+
+No Physlib PR is exactly one of the items above. The closest are #2093, #968, and the open gravitation library #2132. The Lorentzian metric PR is still open. The gravitation library is still open, in Alpha.
+
+## How to contribute
+
+Pick a gap from a gap file. Build it in Lean. Show exit 0 with no sorry. Open a pull request. No claim ships without Lean checking it first. To propose a collaboration, open an issue in this repo.
+
+## References
+
+- Dafermos, Rodnianski, and Shlapentokh-Rothman. Ann. Math. 183 (2016) 787-913. arXiv:1402.7034.
+- Dafermos, Holzegel, and Rodnianski, 2016.
+- Giorgi, Klainerman, and Szeftel, 2022.
+- Jaffe and Witten. Quantum Yang-Mills Theory. Clay problem statement, 2000.
+- Feldman and Osterwalder. Ann. Physics 97 (1976) 80-135.
+- Full detail sits in each library gap file.
+
+## Citing the project
+
+To cite the program, use:
+
+```bibtex
+@misc{physics-in-lean,
+  author = {Dackam, Richardson and the Physics in Lean community},
+  title = {Physics in Lean: The Lean Physics Libraries},
+  year = {2026},
+  publisher = {GitHub},
+  journal = {GitHub repository},
+  howpublished = {\url{https://github.com/richardsondx/physics-in-lean}},
+}
+```
+
+Cite the hub for the program. Cite one library repo for one library. The BibTeX blocks for each library sit in CITING-BLOCKS.md in this repo.
 
 ## Author
 
