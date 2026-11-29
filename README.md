@@ -59,7 +59,7 @@ Baseline: Mathlib v4.36.0. Signature lock: (p, q) = (pluses, minuses); Lorentzia
 | [lean-kerr-metric](https://github.com/richardsondx/lean-kerr-metric) | What Lean needs to build the Kerr metric | Map done. Judge pass agreed. |
 | [lean-kerr-stability](https://github.com/richardsondx/lean-kerr-stability) | The full Kerr stability statement | Statement done. Judge pass agreed. Proof open. |
 | [lean-mass-gap](https://github.com/richardsondx/lean-mass-gap) | The Yang-Mills mass gap statement and its gaps | Map and statement done. Judge pass agreed. Proof open. |
-| Yang-Mills and QFT | Gauge theory, Wightman and Osterwalder-Schrader axioms | Running now. No repo yet. PPhi2 is one track here. Its file is a finite 2-site model, Tier 0, in mathematical-verification 05-yang-mills-mass-gap/PPhi2.lean. Full construction open. |
+| Yang-Mills and QFT | Gauge theory, Wightman and Osterwalder-Schrader axioms | Running now. No repo yet. Full construction open. |
 | [lean-classical-mechanics](https://github.com/richardsondx/lean-classical-mechanics) | Classical mechanics: 1-D Lagrangian and Hamiltonian dynamics, symplectic form, angular momentum, rigid body | Tier 1 pilot done, 29 Nov 2026. 15 theorems. |
 | [lean-thermodynamics-statmech](https://github.com/richardsondx/lean-thermodynamics-statmech) | Thermodynamics and statistical mechanics: Boltzmann weights, entropy, free energy, ideal gas law | Tier 1 pilot done, 29 Nov 2026. 27 theorems, no axioms. |
 | [lean-fluid-dynamics](https://github.com/richardsondx/lean-fluid-dynamics) | Fluid dynamics: continuity, Euler, Navier-Stokes, Bernoulli split | Tier 1 pilot done, 29 Nov 2026. 49 theorems. |
