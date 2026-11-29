@@ -65,7 +65,8 @@ Baseline: Mathlib v4.36.0. Signature lock: (p, q) = (pluses, minuses); Lorentzia
 | [lean-fluid-dynamics](https://github.com/richardsondx/lean-fluid-dynamics) | Fluid dynamics: continuity, Euler, Navier-Stokes, Bernoulli split | Tier 1 pilot done, 29 Nov 2026. 49 theorems. |
 | [lean-cosmology](https://github.com/richardsondx/lean-cosmology) | Cosmology: conformal time, distance duality, inflation | Tier 1 pilot done, 29 Nov 2026. 31 theorems, no axioms. Judge GAP on the fix-cycle envelope only, overrun accepted. |
 | [lean-condensed-matter](https://github.com/richardsondx/lean-condensed-matter) | Condensed matter: lattice, phonon chain, two-band model, BCS gap, Ising pair, Chern number | Tier 1 pilot done, 29 Nov 2026. 25 new theorems. |
-| Electromagnetism and Standard Model | Two Tier 1 pilots left | Floors built in workspace. No repos yet. |
+| [lean-standard-model](https://github.com/richardsondx/lean-standard-model) | Standard Model: gauge factors, Higgs, W and Z masses, photon, Yukawa masses, CKM matrix | Tier 1 pilot done, 29 Nov 2026. 66 theorems. |
+| Electromagnetism | Maxwell equations, potentials, gauge invariance, wave speed | Floor built in workspace. Judge decision open. No repo yet. |
 
 "Map" means a list of gaps. It is a plan, with no proof attached. "Statement" means a Lean statement file. It proves no result on its own. "Judge pass agreed" means an independent check of the files agreed with the claim.
 
@@ -88,7 +89,7 @@ The Kerr stability and mass gap statements were written before the floor is comp
 
 Quantum mechanics here is a Tier 1 pilot. It covers finite-dimensional algebra only. Unbounded operators, the hydrogen spectrum, and Mathlib integration stay open.
 
-PPhi2 has a finite 2-site model in Lean, rated Tier 0. The main construction statement is an empty conjunction, never filled in. The full construction stays open.
+PPhi2 has a finite 2-site model in Lean, rated Tier 0. The main construction statement is a definition only, never proved. It states the continuum OS axioms, a positive gap, and a unique vacuum. The full construction stays open.
 
 ## Status
 
@@ -96,7 +97,7 @@ Updated 29 Nov 2026.
 
 - Floor: 26 of 48. QM Tier 1 done 28 Nov 2026. Kerr wave decay files live on main.
 - Three repos went live 29 Nov 2026: lean-kerr-metric, lean-kerr-stability, lean-mass-gap.
-- Five Tier 1 pilot repos went live 29 Nov 2026: lean-classical-mechanics, lean-thermodynamics-statmech, lean-fluid-dynamics, lean-cosmology, lean-condensed-matter. Electromagnetism and Standard Model have no repos yet.
+- Six Tier 1 pilot repos went live 29 Nov 2026: lean-classical-mechanics, lean-thermodynamics-statmech, lean-fluid-dynamics, lean-cosmology, lean-condensed-matter, lean-standard-model. Electromagnetism has no repo yet, judge decision open.
 - Yang-Mills runs now. The statement compile is on attempt 4. The gauge track waits on compute. Three VM reboots killed compiles overnight.
 - Toolchains differ per repo today. QM, mass gap, and Kerr stability pin Lean v4.23.0. The floor tracks Mathlib v4.36.0. One shared toolchain is a next fix.
 - No code has gone upstream to Mathlib yet. That step comes later.
@@ -121,7 +122,13 @@ Physlib is broad. It digitalizes results from physics into Lean 4. This program 
 | 🟡 Glimm-Jaffe and OS axioms | Axioms merged Nov 20, #2093 | OS axioms as assumed structures, toy work |
 | 🟡 PPhi2 construction | Axioms only, no construction | Finite 2-site model, Tier 0 |
 | 🟢 Finite QM, 6 theorems | Has QM, broader | Tier 1 pilot done 28 Nov |
-| 🟢 Standard Model, particle physics | Core strength | No work here |
+| 🟡 Classical mechanics | Has Lagrangian, Hamiltonian, Poisson bracket | Tier 1 pilot done 29 Nov, 15 theorems |
+| 🟡 Thermodynamics, statistical mechanics | Has thermodynamics, canonical ensemble | Tier 1 pilot done 29 Nov, 27 theorems, no axioms |
+| 🟡 Fluid dynamics | Has Euler, Navier-Stokes, continuity | Tier 1 pilot done 29 Nov, 49 theorems |
+| 🟡 Cosmology | Has FLRW, Friedmann | Tier 1 pilot done 29 Nov, 31 theorems, no axioms |
+| 🟡 Condensed matter | Has band theory, crystal, tight binding | Tier 1 pilot done 29 Nov, 25 new theorems |
+| 🟡 Electromagnetism | Has field strength, plane waves | Floor built, judge open, no repo yet |
+| 🟢 Standard Model, particle physics | Core strength | Tier 1 pilot done 29 Nov, 66 theorems |
 
 No Physlib PR is exactly one of the items above. The closest are #2093, #968, and the open gravitation library #2132. The Lorentzian metric PR is still open. The gravitation library is still open, in Alpha.
 
