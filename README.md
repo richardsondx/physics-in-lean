@@ -98,7 +98,7 @@ Updated 29 Nov 2026.
 - Floor: 26 of 48. QM Tier 1 done 28 Nov 2026. Kerr wave decay files live on main.
 - Three repos went live 29 Nov 2026: lean-kerr-metric, lean-kerr-stability, lean-mass-gap.
 - Seven Tier 1 pilot repos went live 29 Nov 2026: lean-classical-mechanics, lean-thermodynamics-statmech, lean-fluid-dynamics, lean-cosmology, lean-condensed-matter, lean-standard-model, lean-electromagnetism. No Tier 1 pilot is left without a repo.
-- Yang-Mills runs now. The statement compile is on attempt 4. The gauge track waits on compute. Three VM reboots killed compiles overnight.
+- Yang-Mills runs now. The statement file compiled with exit 0 on attempt 6, 29 Nov 2026. Attempt 4 failed with a type error. A VM reboot killed attempt 5. Attempt 6 ran 6,380 seconds. Its log shows no errors and no sorry. Its output file exists, dated 29 Nov 2026, 10:19 UTC. The gauge curvature file also compiled with exit 0. Its output file exists, dated 29 Nov 2026, 04:37 UTC. Exit 0 is a build fact only. The Opus 5.5 and Neon design verdicts still stand against the original statement file. A revised statement targets those reviews. It renames the spec, uses forall over the gauge group, and defines the gap as a spectral gap. Its compile started 29 Nov 2026, 12:37 UTC, and runs now. No judge pass has agreed on either version yet. Five VM restarts killed compiles: about 02:49, 04:40, 06:38, 08:31, and 12:35 UTC.
 - Toolchains differ per repo today. QM, mass gap, and Kerr stability pin Lean v4.23.0. The floor tracks Mathlib v4.36.0. One shared toolchain is a next fix.
 - No code has gone upstream to Mathlib yet. That step comes later.
 
