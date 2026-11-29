@@ -39,10 +39,10 @@ See it working: the 2-sphere test in [lean-geometry-pde](https://github.com/rich
 | [lean-geometry-pde](https://github.com/richardsondx/lean-geometry-pde) | The floor: pseudo-Riemannian metrics and curvature for any signature, Sobolev spaces on manifolds, energy estimates for the wave equation | Active. 26 of 48 checklist items done. |
 | [lean-quantum-mechanics](https://github.com/richardsondx/lean-quantum-mechanics) | Quantum mechanics, Tier 1 pilot: abstract finite-dimensional floor, Hermitian observables, unitary evolution, Born probabilities, six theorems, no axioms | DONE Tier 1, 28 Nov 2026. Unbounded operators, hydrogen spectrum, and Mathlib integration stay open. |
 | [lean-kerr-wave-decay](https://github.com/richardsondx/lean-kerr-wave-decay) | Linear wave decay on Kerr and Schwarzschild black holes: energy estimates, Morawetz, redshift, trapping | Statement and gap map done. All 7 files live on main. |
-| Kerr Lorentzian metric map | Lists what Lean needs to build the Kerr metric in Lorentzian signature | Map done. Judge: DONE. Repo not yet created. |
-| Kerr full stability statement | States the nonlinear stability of Kerr black holes in Lean. The proof stays open. | Statement done. Judge: DONE. Repo not yet created. |
+| [lean-kerr-metric](https://github.com/richardsondx/lean-kerr-metric) | Lists what Lean needs to build the Kerr metric in Lorentzian signature | Map done. Judge: DONE. |
+| [lean-kerr-stability](https://github.com/richardsondx/lean-kerr-stability) | States the nonlinear stability of Kerr black holes in Lean. The proof stays open. | Statement done. Judge: DONE. |
 | Yang-Mills and QFT | Gauge theory, Wightman and Osterwalder–Schrader axioms, sharing the lean-geometry-pde floor | Running now. A statement run plus 4 tracks: gauge theory on R^4, OS reconstruction, the phi4_3 gap, and PPhi2 construction. |
-| Mass gap map | States the Yang-Mills mass gap and lists its gaps. The mass gap stays open. | Map and statement done. Judge: DONE. Repo not yet created. |
+| [lean-mass-gap](https://github.com/richardsondx/lean-mass-gap) | States the Yang-Mills mass gap and lists its gaps. The mass gap stays open. | Map and statement done. Judge: DONE. |
 | [PPhi2](https://github.com/richardsondx/mathematical-verification) | Builds the P(phi)_2 quantum field theory in Lean | Finite version proved. Full construction open. Lives in richardsondx/mathematical-verification. |
 
 ## The rules
