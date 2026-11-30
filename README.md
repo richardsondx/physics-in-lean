@@ -20,7 +20,7 @@ This repo holds the index only. It holds this README, the license, and the logo.
 
 ## What Lean has checked
 
-- The floor is at 32 of 48 checklist items. The audit lists 33 names Mathlib has, 9 it lacks, and 1 satellite.
+- The floor is at 36 of 48 checklist items. The audit lists 33 names Mathlib has, 9 it lacks, and 1 satellite.
 - The 2-sphere test checks scalar curvature equals 2 at one point of one chart. It uses coordinate parts. It is a first check, with no global manifold proof attached. ([SphereTest.lean](https://github.com/richardsondx/lean-geometry-pde/blob/main/lean-phase1/PseudoRiemannian/SphereTest.lean))
 - Quantum mechanics proves six theorems with no axioms. The six are prob_nonneg, unitary_preserves_normSq, expectation_conj, eigenvalue_weighted_conj, eigen_orthogonal_weighted, and evolve_normSq. They cover Born probabilities, unitary evolution, and Hermitian observables in finite dimensions.
 - Kerr wave decay states 13 theorems in Wave/DecayStatement-v07.lean. Lean exits 0. No sorry appears. Axioms stay inside the three allowed.
@@ -53,7 +53,7 @@ Baseline: Mathlib v4.36.0. Signature lock: (p, q) = (pluses, minuses); Lorentzia
 
 | Library | Scope | Status |
 | --- | --- | --- |
-| [lean-geometry-pde](https://github.com/richardsondx/lean-geometry-pde) | The floor: Lorentzian metrics and curvature, Sobolev spaces, wave energy estimates | Built in part. 32 of 48 done. |
+| [lean-geometry-pde](https://github.com/richardsondx/lean-geometry-pde) | The floor: Lorentzian metrics and curvature, Sobolev spaces, wave energy estimates | Built in part. 36 of 48 done. |
 | [lean-quantum-mechanics](https://github.com/richardsondx/lean-quantum-mechanics) | Finite-dimensional quantum mechanics: Hermitian observables, unitary evolution, Born rule | Tier 1 pilot done, 28 Nov 2026. Six theorems, no axioms. |
 | [lean-kerr-wave-decay](https://github.com/richardsondx/lean-kerr-wave-decay) | Linear wave decay on Kerr and Schwarzschild black holes | Statement and gap map done. 13 theorems, exit 0. |
 | [lean-kerr-metric](https://github.com/richardsondx/lean-kerr-metric) | What Lean needs to build the Kerr metric | Map done. Judge pass agreed. |
@@ -95,7 +95,7 @@ PPhi2 has a finite 2-site model in Lean, rated Tier 0. The main construction sta
 
 Updated 29 Nov 2026.
 
-- Floor: 32 of 48. QM Tier 1 done 28 Nov 2026. Kerr wave decay files live on main.
+- Floor: 36 of 48. QM Tier 1 done 28 Nov 2026. Kerr wave decay files live on main.
 - Three repos went live 29 Nov 2026: lean-kerr-metric, lean-kerr-stability, lean-mass-gap.
 - Seven Tier 1 pilot repos went live 29 Nov 2026: lean-classical-mechanics, lean-thermodynamics-statmech, lean-fluid-dynamics, lean-cosmology, lean-condensed-matter, lean-standard-model, lean-electromagnetism. No Tier 1 pilot is left without a repo.
 - Yang-Mills runs now. The statement file compiled with exit 0 on attempt 6, 29 Nov 2026. Attempt 4 failed with a type error. A VM reboot killed attempt 5. Attempt 6 ran 6,380 seconds. Its log shows no errors and no sorry. Its output file exists, dated 29 Nov 2026, 10:19 UTC. The gauge curvature file also compiled with exit 0. Its output file exists, dated 29 Nov 2026, 04:37 UTC. Exit 0 is a build fact only. The Opus 5.5 and Neon design verdicts still stand against the original statement file. A revised statement targets those reviews. It renames the spec, uses forall over the gauge group, and defines the gap as a spectral gap. Its compile started 29 Nov 2026, 12:37 UTC, and runs now. No judge pass has agreed on either version yet. Five VM restarts killed compiles: about 02:49, 04:40, 06:38, 08:31, and 12:35 UTC.
@@ -114,7 +114,7 @@ Physlib is broad. It digitalizes results from physics into Lean 4. This program 
 
 | Area | Physlib | Physics in Lean |
 | --- | --- | --- |
-| 🔴 Lorentzian metrics and curvature | Open PR #968, not in main | Floor, 32 of 48 done |
+| 🔴 Lorentzian metrics and curvature | Open PR #968, not in main | Floor, 36 of 48 done |
 | 🔴 Sobolev spaces, wave energy | No folder in main | Floor, in progress |
 | 🔴 Einstein equations on Mathlib | No core file, FLRW in Alpha | Floor first, then statement |
 | 🔴 Kerr metric, wave decay, stability | No Kerr folder | Map done, 13 theorems, statement done |
