@@ -149,13 +149,13 @@ No Physlib PR is exactly one of the items above. The closest are #2093, #968, an
 
 The chart below sorts the 50 OpenRSI-Physics bench problems into three sets.
 
-- Physics in Lean covers: 5 problems.
+- Physics in Lean covers: 2 problems (maxwell-equilibria and lean-abelian-higgs-vortices).
 - Physlib covers: 22 problems.
-- Neither covers: 23 problems. That set is the gap.
+- Neither covers: 26 problems. That set is the gap.
 
 ![Coverage chart: Physics in Lean, Physlib, and the gap](docs/coverage-chart.svg)
 
-Full chart file: [docs/coverage-chart.svg](docs/coverage-chart.svg). The gap list, with one proposed library per gap, sits in the expansion audit. Wave 1 of that expansion went live 2 Dec 2026 with six libraries: lean-gauge-vortices, lean-einstein-vlasov, lean-kerr-uniqueness, lean-penrose-inequality, lean-fluid-regularity, and lean-cosmic-censorship. The bench task lean-abelian-higgs-vortices moved into the Physics in Lean set. The other five state Commons problems, so no other bench count moved.
+Full chart file: [docs/coverage-chart.svg](docs/coverage-chart.svg). The gap list, with one proposed library per gap, sits in the expansion audit. The audit file is dated 2 Dec 2026 before the Wave 1 landings. Wave 1 of that expansion went live 2 Dec 2026 with six libraries: lean-gauge-vortices, lean-einstein-vlasov, lean-kerr-uniqueness, lean-penrose-inequality, lean-fluid-regularity, and lean-cosmic-censorship. The bench task lean-abelian-higgs-vortices sits in the Physics in Lean set because lean-gauge-vortices landed 2 Dec 2026 stating that bench task. The other five state Commons problems, so no other bench count moved in Wave 1. Three problems first placed in the Physics in Lean set (couette-global-stability, wall-transport-branching, and henon-heiles-chaos) were moved to the Neither set on review: the audit lists each as missing.
 
 ## How to contribute
 
