@@ -4,11 +4,11 @@
 <text x="60" y="96" font-size="19" fill="#26303a">Physics in Lean libraries: 27. Fourteen before the expansion, six in Wave 1, seven in Wave 2 Group 1.</text>
 <text x="60" y="128" font-size="19" fill="#596069">Panel one: the 50 OpenRSI-Physics bench problems, in 7 subfields. Each problem sits in exactly one set.</text>
 <rect x="60" y="146" width="18" height="18" fill="#2f7d6b"/>
-<text x="86" y="161" font-size="19" fill="#16191f">Physics in Lean covers: 5</text>
+<text x="86" y="161" font-size="19" fill="#16191f">Physics in Lean covers: 4</text>
 <rect x="440.5" y="146" width="18" height="18" fill="#4f6f9f"/>
 <text x="466.5" y="161" font-size="19" fill="#16191f">Physlib covers: 22</text>
 <rect x="738.54" y="146" width="18" height="18" fill="#d9c08a"/>
-<text x="764.54" y="161" font-size="19" fill="#16191f">Neither covers (the gap): 23</text>
+<text x="764.54" y="161" font-size="19" fill="#16191f">Neither covers (the gap): 24</text>
 <path d="M 441.0 368.0 A 262 262 0 0 1 697.6 678.1 L 587.5 657.5 A 150 150 0 0 0 440.6 480.0 Z" fill="#8fb0ac" stroke="#ffffff" stroke-width="1.5"/>
 <text x="599" y="499" font-size="14.5" fill="#26303a" text-anchor="middle" transform="rotate(50 599 499)">Quantum information</text>
 <path d="M 442.0 294.0 A 336 336 0 0 1 480.1 296.4 L 472.0 363.9 A 268 268 0 0 0 441.6 362.0 Z" fill="#4f6f9f" stroke="#ffffff" stroke-width="1.2"/>
@@ -65,7 +65,7 @@
 <path d="M 182.4 414.3 A 336 336 0 0 1 208.5 386.5 L 255.4 435.7 A 268 268 0 0 0 234.5 457.9 Z" fill="#4f6f9f" stroke="#ffffff" stroke-width="1.2"/>
 <path d="M 211.5 383.7 A 336 336 0 0 1 240.9 359.4 L 281.2 414.1 A 268 268 0 0 0 257.7 433.5 Z" fill="#d9c08a" stroke="#ffffff" stroke-width="1.2"/>
 <path d="M 286.8 417.4 A 262 262 0 0 1 439.0 368.0 L 439.4 480.0 A 150 150 0 0 0 352.3 508.3 Z" fill="#a9bd97" stroke="#ffffff" stroke-width="1.5"/>
-<path d="M 244.1 357.0 A 336 336 0 0 1 276.4 336.5 L 309.5 395.9 A 268 268 0 0 0 283.8 412.2 Z" fill="#2f7d6b" stroke="#ffffff" stroke-width="1.2"/>
+<path d="M 244.1 357.0 A 336 336 0 0 1 276.4 336.5 L 309.5 395.9 A 268 268 0 0 0 283.8 412.2 Z" fill="#d9c08a" stroke="#ffffff" stroke-width="1.2"/>
 <path d="M 279.9 334.6 A 336 336 0 0 1 314.4 318.3 L 339.8 381.4 A 268 268 0 0 0 312.3 394.4 Z" fill="#2f7d6b" stroke="#ffffff" stroke-width="1.2"/>
 <path d="M 318.2 316.9 A 336 336 0 0 1 354.5 305.1 L 371.8 370.8 A 268 268 0 0 0 342.8 380.2 Z" fill="#2f7d6b" stroke="#ffffff" stroke-width="1.2"/>
 <path d="M 358.4 304.1 A 336 336 0 0 1 395.9 296.9 L 404.8 364.3 A 268 268 0 0 0 374.9 370.0 Z" fill="#2f7d6b" stroke="#ffffff" stroke-width="1.2"/>
@@ -191,7 +191,7 @@
 <text x="1352" y="500.0" font-size="18.5" font-weight="bold" fill="#16191f">Formal proofs (Lean)</text>
 <text x="1730" y="500.0" font-size="18.5" fill="#596069" text-anchor="end">5</text>
 <line x1="1330" y1="515.0" x2="1730" y2="515.0" stroke="#1c1f25" stroke-width="1"/>
-<rect x="1330" y="526.0" width="11" height="11" fill="#2f7d6b"/>
+<rect x="1330" y="526.0" width="11" height="11" fill="#d9c08a"/>
 <text x="1349" y="536.0" font-size="16" fill="#26303a">Lean: recovery</text>
 <rect x="1330" y="545.5" width="11" height="11" fill="#2f7d6b"/>
 <text x="1349" y="555.5" font-size="16" fill="#26303a">Lean: adiabatic</text>
@@ -201,17 +201,17 @@
 <text x="1349" y="594.5" font-size="16" fill="#26303a">Lean: vortices</text>
 <rect x="1330" y="604.0" width="11" height="11" fill="#d9c08a"/>
 <text x="1349" y="614.0" font-size="16" fill="#26303a">Lean: helicity</text>
-<text x="60" y="1195" font-size="14.5" fill="#596069">Rule: ours means a Physics in Lean library holds that exact topic and the gap audit does not list it as missing. Physlib means Physlib holds a library start for that bench domain.</text>
-<text x="60" y="1218" font-size="14.5" fill="#596069">Neither means the gap audit lists the topic as missing in both. Source: OpenRSI-Physics bench data and MISSING-LIBRARIES.md, 2 Dec 2026.</text>
+<text x="60" y="1195" font-size="14.5" fill="#596069">Rule: ours means a landed Physics in Lean library states the bench task or a recorded schema form of that bench task's class. Field level placements are Richardson's decision of 2 Dec 2026.</text>
+<text x="60" y="1218" font-size="14.5" fill="#596069">Physlib means Physlib holds a library start for that bench domain. Neither means the rest. Source: data/openrsi/data/tasks.json and MISSING-LIBRARIES.md, 2 Dec 2026.</text>
 <line x1="60" y1="1300" x2="1700" y2="1300" stroke="#1c1f25" stroke-width="1.5"/>
 <text x="60" y="1344" font-size="30" font-weight="bold" fill="#16191f">Panel two: the 678 Commons problems</text>
 <text x="60" y="1376" font-size="19" fill="#596069">The same three sets, over the full Commons list. Each problem sits in exactly one set.</text>
 <rect x="60" y="1396" width="18" height="18" fill="#2f7d6b"/>
-<text x="86" y="1411" font-size="19" fill="#16191f">Physics in Lean covers: 11</text>
-<rect x="452.28" y="1396" width="18" height="18" fill="#4f6f9f"/>
-<text x="478.28" y="1411" font-size="19" fill="#16191f">Physlib covers: 349</text>
-<rect x="762.0999999999999" y="1396" width="18" height="18" fill="#d9c08a"/>
-<text x="788.0999999999999" y="1411" font-size="19" fill="#16191f">Neither covers (the gap): 318</text>
+<text x="86" y="1411" font-size="19" fill="#16191f">Physics in Lean covers: 3</text>
+<rect x="440.5" y="1396" width="18" height="18" fill="#4f6f9f"/>
+<text x="466.5" y="1411" font-size="19" fill="#16191f">Physlib covers: 352</text>
+<rect x="750.3199999999999" y="1396" width="18" height="18" fill="#d9c08a"/>
+<text x="776.3199999999999" y="1411" font-size="19" fill="#16191f">Neither covers (the gap): 323</text>
 <text x="60" y="1464" font-size="17.5" fill="#16191f">Condensed matter</text>
 <rect x="400.0" y="1448" width="940.0" height="21" fill="#4f6f9f"/>
 <text x="1366" y="1464" font-size="16.5" fill="#26303a">ours 0 · Physlib 76 · neither 0 · total 76</text>
@@ -228,16 +228,15 @@
 <rect x="400.0" y="1596" width="544.2" height="21" fill="#4f6f9f"/>
 <text x="1366" y="1612" font-size="16.5" fill="#26303a">ours 0 · Physlib 44 · neither 0 · total 44</text>
 <text x="60" y="1649" font-size="17.5" fill="#16191f">Gravitation</text>
-<rect x="400.0" y="1633" width="98.9" height="21" fill="#2f7d6b"/>
-<rect x="498.9" y="1633" width="420.5" height="21" fill="#d9c08a"/>
-<text x="1366" y="1649" font-size="16.5" fill="#26303a">ours 8 · Physlib 0 · neither 34 · total 42</text>
+<rect x="400.0" y="1633" width="37.1" height="21" fill="#2f7d6b"/>
+<rect x="437.1" y="1633" width="482.4" height="21" fill="#d9c08a"/>
+<text x="1366" y="1649" font-size="16.5" fill="#26303a">ours 3 · Physlib 0 · neither 39 · total 42</text>
 <text x="60" y="1686" font-size="17.5" fill="#16191f">Mathematical physics</text>
 <rect x="400.0" y="1670" width="519.5" height="21" fill="#d9c08a"/>
 <text x="1366" y="1686" font-size="16.5" fill="#26303a">ours 0 · Physlib 0 · neither 42 · total 42</text>
 <text x="60" y="1723" font-size="17.5" fill="#16191f">Fluid dynamics</text>
-<rect x="400.0" y="1707" width="37.1" height="21" fill="#2f7d6b"/>
-<rect x="437.1" y="1707" width="470.0" height="21" fill="#4f6f9f"/>
-<text x="1366" y="1723" font-size="16.5" fill="#26303a">ours 3 · Physlib 38 · neither 0 · total 41</text>
+<rect x="400.0" y="1707" width="507.1" height="21" fill="#4f6f9f"/>
+<text x="1366" y="1723" font-size="16.5" fill="#26303a">ours 0 · Physlib 41 · neither 0 · total 41</text>
 <text x="60" y="1760" font-size="17.5" fill="#16191f">Cosmology</text>
 <rect x="400.0" y="1744" width="482.4" height="21" fill="#4f6f9f"/>
 <text x="1366" y="1760" font-size="16.5" fill="#26303a">ours 0 · Physlib 39 · neither 0 · total 39</text>
@@ -271,6 +270,6 @@
 <text x="60" y="2130" font-size="17.5" fill="#16191f">Interdisciplinary</text>
 <rect x="400.0" y="2114" width="148.4" height="21" fill="#d9c08a"/>
 <text x="1366" y="2130" font-size="16.5" fill="#26303a">ours 0 · Physlib 0 · neither 12 · total 12</text>
-<text x="60" y="2169" font-size="14.5" fill="#596069">Rule: ours means a landed Physics in Lean library states that exact problem. Physlib means Physlib holds a library start for that problem's field.</text>
-<text x="60" y="2192" font-size="14.5" fill="#596069">Neither means no library on either side states the problem and Physlib holds no start for its field. Covers never means solved. Source: OpenRSI-Physics Commons data (commons_founding.json) and MISSING-LIBRARIES.md, 2 Dec 2026.</text>
+<text x="60" y="2169" font-size="14.5" fill="#596069">Rule: ours means a landed Physics in Lean library states that problem. A recorded schema form of that same problem counts. A partial form does not count.</text>
+<text x="60" y="2192" font-size="14.5" fill="#596069">Physlib means Physlib holds a library start for that problem's field. Neither means the rest. Covers never means solved. Source: data/openrsi/data/commons_founding.json and MISSING-LIBRARIES.md, 2 Dec 2026.</text>
 </svg>
