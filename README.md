@@ -4,7 +4,7 @@
 
 # Physics in Lean
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![Mathlib review](https://img.shields.io/badge/Mathlib_review-not_submitted-lightgrey)](https://github.com/richardsondx/lean-geometry-pde/blob/main/docs/CHECKLIST.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 
 Physics in Lean puts physics into Lean 4. It builds the libraries physics needs. Lean checks every definition. It starts with the geometry layer Mathlib lacks. Then it states the great problems of mathematical physics that stand on that layer.
