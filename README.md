@@ -83,6 +83,8 @@ Baseline: Mathlib v4.36.0. Signature lock: (p, q) = (pluses, minuses); Lorentzia
 | [lean-quantum-foundations](https://github.com/richardsondx/lean-quantum-foundations) | Quantum foundations: contextuality, Kochen-Specker class, Peres-Mermin parity argument | Tier 1 pilot done, 2 Dec 2026. 3 theorems, 2 statements. |
 | [lean-quantum-dynamics](https://github.com/richardsondx/lean-quantum-dynamics) | Quantum dynamics: adiabatic theorem class, spectral projections, leakage bound | Tier 1 pilot done, 2 Dec 2026. 7 theorems, 2 statements. States the bench task lean-adiabatic-theorem class. |
 | [lean-stochastic-thermodynamics](https://github.com/richardsondx/lean-stochastic-thermodynamics) | Stochastic thermodynamics: entropy production, thermodynamic uncertainty relation | Tier 1 pilot done, 2 Dec 2026. 6 theorems, 2 statements. States the bench task lean-tur-steady-state class. |
+| [lean-packing-optimization](https://github.com/richardsondx/lean-packing-optimization) | Sphere packing and kissing numbers: density algebra, Cohn-Elkies bound and tetrahedra packing statements | Tier 1 pilot done, 2 Dec 2026. 10 theorems, 4 statements. States the bench task kissing-numbers and tetrahedra-packing classes. |
+| [lean-sphere-geometry-optimization](https://github.com/richardsondx/lean-sphere-geometry-optimization) | Sphere geometry optimization: Thomson problem, spherical codes, Tammes problem, recorded configuration energy | Tier 1 pilot done, 2 Dec 2026. 13 theorems, 3 statements. States the bench task tammes-spherical-codes, thomson-large-n, and thomson-optimality classes. |
 
 "Map" means a list of gaps. It is a plan, with no proof attached. "Statement" means a Lean statement file. It proves no result on its own. "Judge pass agreed" means an independent check of the files agreed with the claim.
 
@@ -111,6 +113,7 @@ PPhi2 has a finite 2-site model in Lean, rated Tier 0. The main construction sta
 
 Updated 2 Dec 2026.
 
+- Two Wave 2 Group 2 expansion repos (the packing group) went live 2 Dec 2026: lean-packing-optimization, lean-sphere-geometry-optimization. Each is a Tier 1 pilot. Each states OpenRSI problem classes in Lean and proves its first recorded consequences. Counts: 10 and 13 theorems. Each passed an independent checker pass. Physics in Lean now holds 29 libraries. Their CI workflow files wait on the same token permission fix as the Wave 1 repos. The badges point at a workflow that is not on those repos yet.
 - Seven Wave 2 Group 1 expansion repos (the quantum group) went live 2 Dec 2026: lean-quantum-information, lean-quantum-error-correction, lean-bell-nonlocality, lean-linear-optics, lean-quantum-foundations, lean-quantum-dynamics, lean-stochastic-thermodynamics. Each is a Tier 1 pilot. Each states one OpenRSI problem class in Lean and proves its first recorded consequences. Counts: 9, 13, 6, 13, 3, 7, and 6 theorems. Each passed an independent checker pass. Physics in Lean now holds 27 libraries. Their CI workflow files wait on the same token permission fix as the Wave 1 repos. The badges point at a workflow that is not on those repos yet.
 - Six Wave 1 expansion repos went live 2 Dec 2026: lean-gauge-vortices, lean-einstein-vlasov, lean-kerr-uniqueness, lean-penrose-inequality, lean-fluid-regularity, lean-cosmic-censorship. Each is a Tier 1 pilot. Each states one OpenRSI problem class in Lean and proves its first recorded consequences. Counts: 6, 14, 17, 9, 12, and 17 theorems. Each passed an independent checker pass. Their CI workflow files wait on a token permission fix. The badges point at a workflow that is not on those repos yet.
 - Floor: 46 of 48. QM Tier 1 done 28 Nov 2026. Kerr wave decay files live on main.
@@ -159,9 +162,9 @@ The chart below has two panels. Each panel sorts its problems into the same thre
 
 Panel one sorts the 50 OpenRSI-Physics bench problems.
 
-- Physics in Lean covers: 4 problems (maxwell-equilibria, lean-abelian-higgs-vortices, lean-adiabatic-theorem, and lean-tur-steady-state).
+- Physics in Lean covers: 9 problems (maxwell-equilibria, lean-abelian-higgs-vortices, lean-adiabatic-theorem, lean-tur-steady-state, kissing-numbers, tetrahedra-packing, tammes-spherical-codes, thomson-large-n, and thomson-optimality).
 - Physlib covers: 22 problems.
-- Neither covers: 24 problems. That set is the gap.
+- Neither covers: 19 problems. That set is the gap.
 
 Panel two sorts the 678 OpenRSI-Physics Commons problems, one bar per field.
 
@@ -169,7 +172,7 @@ Panel two sorts the 678 OpenRSI-Physics Commons problems, one bar per field.
 - Physlib covers: 352 problems. Physlib holds a library start for each of these problems' fields.
 - Neither covers: 323 problems. That set is the gap.
 
-Physics in Lean holds 27 libraries: 14 before the expansion, 6 in Wave 1, and 7 in Wave 2 Group 1. The chart title line states that count.
+Physics in Lean holds 29 libraries: 14 before the expansion, 6 in Wave 1, 7 in Wave 2 Group 1, and 2 in Wave 2 Group 2. The chart title line states that count.
 
 Field level placement applies to panel one and to the Physlib sets, by Richardson's decision of 2 Dec 2026. Panel one counts a bench task as ours when a landed library states the bench task or a recorded schema form of that bench task's class, with the field level placements named in that decision. Panel two counts a Commons problem as ours only when a landed library states that problem. A recorded schema form of that same problem counts. A partial form does not count.
 
@@ -178,6 +181,8 @@ Field level placement applies to panel one and to the Physlib sets, by Richardso
 Full chart file: [docs/coverage-chart.svg](docs/coverage-chart.svg). The gap list, with one proposed library per gap, sits in the expansion audit. Wave 1 of that expansion went live 2 Dec 2026 with six libraries: lean-gauge-vortices, lean-einstein-vlasov, lean-kerr-uniqueness, lean-penrose-inequality, lean-fluid-regularity, and lean-cosmic-censorship. The bench task lean-abelian-higgs-vortices sits in the Physics in Lean set because lean-gauge-vortices landed 2 Dec 2026 stating that bench task. The other five libraries state Commons problem classes, so no other bench count moved in Wave 1. Three problems first placed in the Physics in Lean set (couette-global-stability, wall-transport-branching, and henon-heiles-chaos) were moved to the Neither set on review: the audit lists each as missing.
 
 Wave 2 Group 1, the quantum group, went live 2 Dec 2026 with seven libraries: lean-quantum-information, lean-quantum-error-correction, lean-bell-nonlocality, lean-linear-optics, lean-quantum-foundations, lean-quantum-dynamics, and lean-stochastic-thermodynamics. Two bench tasks moved to the Physics in Lean set in this group: lean-adiabatic-theorem and lean-tur-steady-state. Each sits there because the landed library of the same unit states a recorded schema form of that bench task's class. lean-qi-fidelity-v2 does not sit in that set: lean-quantum-information states the Uhlmann fidelity class, a warm-up class for the recovery task, and it states no recovery statement. The group states no Commons problem by id, so no Commons count moved from this group. Panel two counts a field as Physlib when Physlib holds a library start for that field. The mathematical physics field counts as neither: the Physlib Mathematics folder holds tools for Physlib itself and states no Commons problem class in that field.
+
+Wave 2 Group 2, the packing group, went live 2 Dec 2026 with two libraries: lean-packing-optimization and lean-sphere-geometry-optimization. Five bench tasks moved to the Physics in Lean set in this group: kissing-numbers and tetrahedra-packing, whose classes lean-packing-optimization states, and tammes-spherical-codes, thomson-large-n, and thomson-optimality, whose classes lean-sphere-geometry-optimization states as recorded schema forms, with optimality open. Two bench tasks stay in the Neither set: kelvin-foam and lj-morse-clusters. Each library names them in its gap file as not stated. The group states no Commons problem by id, so no Commons count moved from this group.
 
 Round 2 review, 2 Dec 2026: eight Commons ids left the Physics in Lean set. PC-000017: the problem is the AdS exterior problem, and the library states the flat Schwarzschild statement. PC-000019: the problem needs the positive Lambda classification, and the library does not state it. PC-000023: the library bounds a recorded horizon area, not the least area of the data problem. PC-000025: the problem asks the one-half isotropic bound, and the library states the 8/9 Buchdahl bound. PC-000026: the problem asks nonspherical axisymmetric equilibria, and no declaration states it. PC-000713: the problem asks smoothness, and the library states the Leray energy inequality. PC-000717: the problem is the Onsager endpoint for Euler, and the library states Serrin for Navier-Stokes. PC-000726: the problem asks the steady finite dissipation form, and the library states an ancient bounded energy form. The five gravitation ids fall to Neither. The three fluid dynamics ids fall to Physlib, because Physlib holds a library start for that field. Panel two counts are now 3, 352, and 323.
 

@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1760" height="2273" viewBox="0 0 1760 2273" font-family="Georgia, serif">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="60" y="64" font-size="34" font-weight="bold" fill="#16191f">Coverage: Physics in Lean, Physlib, and the gap</text>
-<text x="60" y="96" font-size="19" fill="#26303a">Physics in Lean libraries: 27. Fourteen before the expansion, six in Wave 1, seven in Wave 2 Group 1.</text>
+<text x="60" y="96" font-size="19" fill="#26303a">Physics in Lean libraries: 29. Fourteen before the expansion, six in Wave 1, seven in Wave 2 Group 1, two in Wave 2 Group 2.</text>
 <text x="60" y="128" font-size="19" fill="#596069">Panel one: the 50 OpenRSI-Physics bench problems, in 7 subfields. Each problem sits in exactly one set.</text>
 <rect x="60" y="146" width="18" height="18" fill="#2f7d6b"/>
-<text x="86" y="161" font-size="19" fill="#16191f">Physics in Lean covers: 4</text>
+<text x="86" y="161" font-size="19" fill="#16191f">Physics in Lean covers: 9</text>
 <rect x="440.5" y="146" width="18" height="18" fill="#4f6f9f"/>
 <text x="466.5" y="161" font-size="19" fill="#16191f">Physlib covers: 22</text>
 <rect x="738.54" y="146" width="18" height="18" fill="#d9c08a"/>
-<text x="764.54" y="161" font-size="19" fill="#16191f">Neither covers (the gap): 24</text>
+<text x="764.54" y="161" font-size="19" fill="#16191f">Neither covers (the gap): 19</text>
 <path d="M 441.0 368.0 A 262 262 0 0 1 697.6 678.1 L 587.5 657.5 A 150 150 0 0 0 440.6 480.0 Z" fill="#8fb0ac" stroke="#ffffff" stroke-width="1.5"/>
 <text x="599" y="499" font-size="14.5" fill="#26303a" text-anchor="middle" transform="rotate(50 599 499)">Quantum information</text>
 <path d="M 442.0 294.0 A 336 336 0 0 1 480.1 296.4 L 472.0 363.9 A 268 268 0 0 0 441.6 362.0 Z" fill="#4f6f9f" stroke="#ffffff" stroke-width="1.2"/>
@@ -28,12 +28,12 @@
 <path d="M 697.2 680.1 A 262 262 0 0 1 567.1 859.1 L 512.8 761.2 A 150 150 0 0 0 587.2 658.7 Z" fill="#c9b083" stroke="#ffffff" stroke-width="1.5"/>
 <text x="607" y="751" font-size="14.5" fill="#26303a" text-anchor="middle" transform="rotate(126 607 751)">Packings &amp; geometry</text>
 <path d="M 769.7 694.9 A 336 336 0 0 1 760.2 731.9 L 695.4 711.3 A 268 268 0 0 0 702.9 681.8 Z" fill="#d9c08a" stroke="#ffffff" stroke-width="1.2"/>
-<path d="M 758.9 735.7 A 336 336 0 0 1 744.9 771.2 L 683.2 742.7 A 268 268 0 0 0 694.4 714.3 Z" fill="#d9c08a" stroke="#ffffff" stroke-width="1.2"/>
+<path d="M 758.9 735.7 A 336 336 0 0 1 744.9 771.2 L 683.2 742.7 A 268 268 0 0 0 694.4 714.3 Z" fill="#2f7d6b" stroke="#ffffff" stroke-width="1.2"/>
 <path d="M 743.2 774.9 A 336 336 0 0 1 724.8 808.3 L 667.1 772.2 A 268 268 0 0 0 681.8 745.6 Z" fill="#d9c08a" stroke="#ffffff" stroke-width="1.2"/>
-<path d="M 722.6 811.7 A 336 336 0 0 1 700.2 842.6 L 647.5 799.6 A 268 268 0 0 0 665.4 775.0 Z" fill="#d9c08a" stroke="#ffffff" stroke-width="1.2"/>
-<path d="M 697.6 845.7 A 336 336 0 0 1 671.5 873.5 L 624.6 824.3 A 268 268 0 0 0 645.5 802.1 Z" fill="#d9c08a" stroke="#ffffff" stroke-width="1.2"/>
-<path d="M 668.5 876.3 A 336 336 0 0 1 639.1 900.6 L 598.8 845.9 A 268 268 0 0 0 622.3 826.5 Z" fill="#d9c08a" stroke="#ffffff" stroke-width="1.2"/>
-<path d="M 635.9 903.0 A 336 336 0 0 1 603.6 923.5 L 570.5 864.1 A 268 268 0 0 0 596.2 847.8 Z" fill="#d9c08a" stroke="#ffffff" stroke-width="1.2"/>
+<path d="M 722.6 811.7 A 336 336 0 0 1 700.2 842.6 L 647.5 799.6 A 268 268 0 0 0 665.4 775.0 Z" fill="#2f7d6b" stroke="#ffffff" stroke-width="1.2"/>
+<path d="M 697.6 845.7 A 336 336 0 0 1 671.5 873.5 L 624.6 824.3 A 268 268 0 0 0 645.5 802.1 Z" fill="#2f7d6b" stroke="#ffffff" stroke-width="1.2"/>
+<path d="M 668.5 876.3 A 336 336 0 0 1 639.1 900.6 L 598.8 845.9 A 268 268 0 0 0 622.3 826.5 Z" fill="#2f7d6b" stroke="#ffffff" stroke-width="1.2"/>
+<path d="M 635.9 903.0 A 336 336 0 0 1 603.6 923.5 L 570.5 864.1 A 268 268 0 0 0 596.2 847.8 Z" fill="#2f7d6b" stroke="#ffffff" stroke-width="1.2"/>
 <path d="M 565.3 860.1 A 262 262 0 0 1 344.5 874.0 L 385.3 769.7 A 150 150 0 0 0 511.7 761.7 Z" fill="#d8c9a3" stroke="#ffffff" stroke-width="1.5"/>
 <text x="453" y="836" font-size="14.5" fill="#26303a" text-anchor="middle" transform="rotate(176 453 836)">Dynamics &amp; math. physics</text>
 <path d="M 600.1 925.4 A 336 336 0 0 1 565.6 941.7 L 540.2 878.6 A 268 268 0 0 0 567.7 865.6 Z" fill="#d9c08a" stroke="#ffffff" stroke-width="1.2"/>
@@ -111,17 +111,17 @@
 <line x1="880" y1="537.0" x2="1280" y2="537.0" stroke="#1c1f25" stroke-width="1"/>
 <rect x="880" y="548.0" width="11" height="11" fill="#d9c08a"/>
 <text x="899" y="558.0" font-size="16" fill="#26303a">Kelvin foam</text>
-<rect x="880" y="567.5" width="11" height="11" fill="#d9c08a"/>
+<rect x="880" y="567.5" width="11" height="11" fill="#2f7d6b"/>
 <text x="899" y="577.5" font-size="16" fill="#26303a">Kissing numbers</text>
 <rect x="880" y="587.0" width="11" height="11" fill="#d9c08a"/>
 <text x="899" y="597.0" font-size="16" fill="#26303a">LJ/Morse clusters</text>
-<rect x="880" y="606.5" width="11" height="11" fill="#d9c08a"/>
+<rect x="880" y="606.5" width="11" height="11" fill="#2f7d6b"/>
 <text x="899" y="616.5" font-size="16" fill="#26303a">Tammes problem</text>
-<rect x="880" y="626.0" width="11" height="11" fill="#d9c08a"/>
+<rect x="880" y="626.0" width="11" height="11" fill="#2f7d6b"/>
 <text x="899" y="636.0" font-size="16" fill="#26303a">Tetrahedra packing</text>
-<rect x="880" y="645.5" width="11" height="11" fill="#d9c08a"/>
+<rect x="880" y="645.5" width="11" height="11" fill="#2f7d6b"/>
 <text x="899" y="655.5" font-size="16" fill="#26303a">Thomson, large N</text>
-<rect x="880" y="665.0" width="11" height="11" fill="#d9c08a"/>
+<rect x="880" y="665.0" width="11" height="11" fill="#2f7d6b"/>
 <text x="899" y="675.0" font-size="16" fill="#26303a">Thomson optimality</text>
 <rect x="880" y="702.5" width="14" height="14" fill="#d8c9a3"/>
 <text x="902" y="714.5" font-size="18.5" font-weight="bold" fill="#16191f">Dynamics &amp; math. physics</text>
