@@ -149,15 +149,17 @@ No Physlib PR is exactly one of the items above. The closest are #2093, #968, an
 
 The chart below sorts the 50 OpenRSI-Physics bench problems into three sets.
 
-- Physics in Lean covers: 1 problem (lean-abelian-higgs-vortices).
-- Physlib covers: 11 problems.
-- Neither covers: 38 problems. That set is the gap.
+- Physics in Lean covers: 2 problems (maxwell-equilibria and lean-abelian-higgs-vortices).
+- Physlib covers: 22 problems.
+- Neither covers: 26 problems. That set is the gap.
+
+The chart counts at field level, by a decision on 2 Dec 2026: a problem sits in a set when that side holds a library for the problem's field or its exact topic.
 
 ![Coverage chart: Physics in Lean, Physlib, and the gap](docs/coverage-chart.svg)
 
 Full chart file: [docs/coverage-chart.svg](docs/coverage-chart.svg). The gap list, with one proposed library per gap, sits in the expansion audit. Wave 1 of that expansion went live 2 Dec 2026 with six libraries: lean-gauge-vortices, lean-einstein-vlasov, lean-kerr-uniqueness, lean-penrose-inequality, lean-fluid-regularity, and lean-cosmic-censorship. The bench task lean-abelian-higgs-vortices sits in the Physics in Lean set because lean-gauge-vortices landed 2 Dec 2026 stating that bench task. The other five state Commons problems, so no other bench count moved in Wave 1. Three problems first placed in the Physics in Lean set (couette-global-stability, wall-transport-branching, and henon-heiles-chaos) were moved to the Neither set on review: the audit lists each as missing.
 
-A full recount on 2 Dec 2026 read every Lean file of all 20 libraries and grepped Physlib in full, at problem level: a problem sits in a set only when a library states that problem or proves theorems on that exact system. An independent checker re-derived the Physics in Lean set from the live repos alone and agreed. The recount moved maxwell-equilibria to Neither: lean-electromagnetism states in its own README that it has no point-charge Coulomb field, and that bench problem is about equilibrium points of point charges. The recount also moved 11 problems from the Physlib set to Neither, where Physlib holds a neighbouring field but no file on the problem itself: fermion-encoding-lattice-v2, hubbard-encoding-cost, physics-algebra-tensor-rank, quantum-backflow-bound-v2, gluon-amplitude-slp, lattice-yang-mills-bootstrap, rydberg-robust-cz, three-body-periodic-orbits, three-body-periodic-orbits-v2, central-configurations-n8, and site-percolation-square. Eleven more problems stay in the Physlib set for now under a field-level reading, while the problem-level recount lists them as missing in Physlib too: the ten quantum error correction tasks and be-triplet-polarizability. Those 11 wait on a granularity decision. Covers never means solved.
+A full recount on 2 Dec 2026 read every Lean file of all 20 libraries and grepped Physlib in full, at problem level: a problem sits in a set only when a library states that problem or proves theorems on that exact system. That recount stands as evidence. The chart counts at field level, by the decision named above, so its counts differ from the recount counts. Under field level, maxwell-equilibria sits in the Physics in Lean set: lean-electromagnetism covers the Maxwell field for that problem. The 22 Physlib problems each have a Physlib library start for their bench domain. Eleven of them have no Physlib file on the problem itself: fermion-encoding-lattice-v2, hubbard-encoding-cost, physics-algebra-tensor-rank, quantum-backflow-bound-v2, gluon-amplitude-slp, lattice-yang-mills-bootstrap, rydberg-robust-cz, three-body-periodic-orbits, three-body-periodic-orbits-v2, central-configurations-n8, and site-percolation-square. Eleven more sit in the Physlib set at field level with no Physlib file on the problem itself: the ten quantum error correction tasks and be-triplet-polarizability. Covers never means solved.
 
 ## How to contribute
 
