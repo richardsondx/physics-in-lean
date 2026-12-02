@@ -70,6 +70,12 @@ Baseline: Mathlib v4.36.0. Signature lock: (p, q) = (pluses, minuses); Lorentzia
 | [lean-condensed-matter](https://github.com/richardsondx/lean-condensed-matter) | Condensed matter: lattice, phonon chain, two-band model, BCS gap, Ising pair, Chern number | Tier 1 pilot done, 29 Nov 2026. 25 new theorems. |
 | [lean-standard-model](https://github.com/richardsondx/lean-standard-model) | Standard Model: gauge factors, Higgs, W and Z masses, photon, Yukawa masses, CKM matrix | Tier 1 pilot done, 29 Nov 2026. 66 theorems. |
 | [lean-electromagnetism](https://github.com/richardsondx/lean-electromagnetism) | Electromagnetism: Maxwell equations, potentials, gauge invariance, wave speed | Tier 1 pilot done, 29 Nov 2026. 9 theorems. |
+| [lean-gauge-vortices](https://github.com/richardsondx/lean-gauge-vortices) | Abelian Higgs vortices: Bogomolny identities, flux quantization, energy bound, Taubes statement | Tier 1 pilot done, 2 Dec 2026. 6 theorems, 2 statements. States the bench task lean-abelian-higgs-vortices. |
+| [lean-einstein-vlasov](https://github.com/richardsondx/lean-einstein-vlasov) | Einstein-Vlasov: mass shell, redshift, Buchdahl bound and Rein-Rendall statements | Tier 1 pilot done, 2 Dec 2026. 14 theorems, 3 statements. |
+| [lean-kerr-uniqueness](https://github.com/richardsondx/lean-kerr-uniqueness) | Kerr uniqueness statements, PC-000016, PC-000017, PC-000019 class, horizon algebra | Tier 1 pilot done, 2 Dec 2026. 17 theorems, 3 statements. |
+| [lean-penrose-inequality](https://github.com/richardsondx/lean-penrose-inequality) | Penrose inequality: mass lower bound, Hawking mass, Schwarzschild saturation, PC-000023 statement | Tier 1 pilot done, 2 Dec 2026. 9 theorems, 3 statements. |
+| [lean-fluid-regularity](https://github.com/richardsondx/lean-fluid-regularity) | Navier-Stokes regularity: energy inequality consequences, Serrin, CKN, and Liouville statements, PC-000713, PC-000717, PC-000726 class | Tier 1 pilot done, 2 Dec 2026. 12 theorems, 4 statements. |
+| [lean-cosmic-censorship](https://github.com/richardsondx/lean-cosmic-censorship) | Cosmic censorship: weak and strong statements, Kerr bound, horizon algebra | Tier 1 pilot done, 2 Dec 2026. 17 theorems, 3 statements. |
 
 "Map" means a list of gaps. It is a plan, with no proof attached. "Statement" means a Lean statement file. It proves no result on its own. "Judge pass agreed" means an independent check of the files agreed with the claim.
 
@@ -96,8 +102,9 @@ PPhi2 has a finite 2-site model in Lean, rated Tier 0. The main construction sta
 
 ## Status
 
-Updated 1 Dec 2026.
+Updated 2 Dec 2026.
 
+- Six Wave 1 expansion repos went live 2 Dec 2026: lean-gauge-vortices, lean-einstein-vlasov, lean-kerr-uniqueness, lean-penrose-inequality, lean-fluid-regularity, lean-cosmic-censorship. Each is a Tier 1 pilot. Each states one OpenRSI problem class in Lean and proves its first recorded consequences. Counts: 6, 14, 17, 9, 12, and 17 theorems. Each passed an independent checker pass. Their CI workflow files wait on a token permission fix. The badges point at a workflow that is not on those repos yet.
 - Floor: 46 of 48. QM Tier 1 done 28 Nov 2026. Kerr wave decay files live on main.
 - Lean proves the Sobolev embedding, the Poincare inequality, and the trace theorem, 1 Dec 2026. The embedding maps H^1(R^3) into L^6 in closure form only. The Poincare inequality covers a bounded domain and the zero-trace subspace only. The trace theorem covers the unit cube face and smooth functions only. Lean also proves weighted spaces on the unit ball in R^3 only, 30 Nov 2026. Two items remain: RFC approval and the Mathlib merge.
 - Lean proves the bridge identity H^1 = W^{1,2}, 1 Dec 2026. SobolevSlice exits 0 against the live carriers, standard axioms only. A judge pass agreed on pred-bridge-restore-thin-v02. The migration build on v4.36.0 also passes, 8 modules exit 0 with 0 warnings. The linter cleanup also passes on those 8 modules.
@@ -142,13 +149,13 @@ No Physlib PR is exactly one of the items above. The closest are #2093, #968, an
 
 The chart below sorts the 50 OpenRSI-Physics bench problems into three sets.
 
-- Physics in Lean covers: 4 problems.
+- Physics in Lean covers: 5 problems.
 - Physlib covers: 22 problems.
-- Neither covers: 24 problems. That set is the gap.
+- Neither covers: 23 problems. That set is the gap.
 
 ![Coverage chart: Physics in Lean, Physlib, and the gap](docs/coverage-chart.svg)
 
-Full chart file: [docs/coverage-chart.svg](docs/coverage-chart.svg). The gap list, with one proposed library per gap, sits in the expansion audit. Wave 1 of that expansion starts with lean-gauge-vortices.
+Full chart file: [docs/coverage-chart.svg](docs/coverage-chart.svg). The gap list, with one proposed library per gap, sits in the expansion audit. Wave 1 of that expansion went live 2 Dec 2026 with six libraries: lean-gauge-vortices, lean-einstein-vlasov, lean-kerr-uniqueness, lean-penrose-inequality, lean-fluid-regularity, and lean-cosmic-censorship. The bench task lean-abelian-higgs-vortices moved into the Physics in Lean set. The other five state Commons problems, so no other bench count moved.
 
 ## How to contribute
 
