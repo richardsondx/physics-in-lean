@@ -138,6 +138,18 @@ Physlib is broad. It digitalizes results from physics into Lean 4. This program 
 
 No Physlib PR is exactly one of the items above. The closest are #2093, #968, and the open gravitation library #2132. The Lorentzian metric PR is still open. The gravitation library is still open, in Alpha.
 
+## Coverage: us, Physlib, and the gap
+
+The chart below sorts the 50 OpenRSI-Physics bench problems into three sets.
+
+- Physics in Lean covers: 4 problems.
+- Physlib covers: 22 problems.
+- Neither covers: 24 problems. That set is the gap.
+
+![Coverage chart: Physics in Lean, Physlib, and the gap](docs/coverage-chart.svg)
+
+Full chart file: [docs/coverage-chart.svg](docs/coverage-chart.svg). The gap list, with one proposed library per gap, sits in the expansion audit. Wave 1 of that expansion starts with lean-gauge-vortices.
+
 ## How to contribute
 
 Pick a gap from a gap file. Build it in Lean. Show exit 0 with no sorry. Open a pull request. No claim ships without Lean checking it first. To propose a collaboration, open an issue in this repo.
