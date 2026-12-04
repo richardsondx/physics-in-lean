@@ -207,6 +207,18 @@ Field level placement applies to panel one and to the Physlib sets, by Richardso
 
 ![Coverage chart: Physics in Lean, Physlib, and the gap](docs/coverage-chart.svg)
 
+## Theorems and lemmas: us, Physlib, and the gap
+
+The chart below counts theorems and lemmas in the Lean files, with the same rule on both sides: a theorem or a lemma at the start of a line.
+
+- Physics in Lean: 1,594 counted results, 1,549 theorems and 45 lemmas, in 61 libraries, counted 4 Dec 2026. All 45 lemmas sit in the floor library.
+- Physlib main: 9,961 counted results, 454 theorems and 9,507 lemmas, counted 2 Dec 2026. Physlib states most results as lemmas.
+- The gap: 301 of the 678 OpenRSI-Physics Commons problems sit in neither library. No library has started these.
+
+![Theorem and lemma chart: Physics in Lean, Physlib, and the gap](docs/theorem-lemma-chart.svg)
+
+Full chart file: [docs/theorem-lemma-chart.svg](docs/theorem-lemma-chart.svg).
+
 Full chart file: [docs/coverage-chart.svg](docs/coverage-chart.svg). The gap list, with one proposed library per gap, sits in the expansion audit. Wave 1 of that expansion went live 2 Dec 2026 with six libraries: lean-gauge-vortices, lean-einstein-vlasov, lean-kerr-uniqueness, lean-penrose-inequality, lean-fluid-regularity, and lean-cosmic-censorship. The bench task lean-abelian-higgs-vortices sits in the Physics in Lean set because lean-gauge-vortices landed 2 Dec 2026 stating that bench task. The other five libraries state problem classes outside the bench set, so no other bench count moved in Wave 1. Three problems first placed in the Physics in Lean set (couette-global-stability, wall-transport-branching, and henon-heiles-chaos) were moved to the Neither set on review: the audit lists each as missing.
 
 Wave 2 Group 1, the quantum group, went live 2 Dec 2026 with seven libraries: lean-quantum-information, lean-quantum-error-correction, lean-bell-nonlocality, lean-linear-optics, lean-quantum-foundations, lean-quantum-dynamics, and lean-stochastic-thermodynamics. Two bench tasks moved to the Physics in Lean set in this group: lean-adiabatic-theorem and lean-tur-steady-state. Each sits there because the landed library of the same unit states a recorded schema form of that bench task's class. lean-qi-fidelity-v2 does not sit in that set: lean-quantum-information states the Uhlmann fidelity class, a warm-up class for the recovery task, and it states no recovery statement.
