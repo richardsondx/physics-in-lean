@@ -1,28 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="1240" viewBox="0 0 1760 1240" font-family="Georgia, serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="1080" viewBox="0 0 1760 1080" font-family="Georgia, serif">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<text x="60" y="64" font-size="34" font-weight="bold" fill="#16191f" text-anchor="start">Theorems and lemmas: Physics in Lean, Physlib, and the gap</text>
-<text x="60" y="98" font-size="19" font-weight="normal" fill="#26303a" text-anchor="start">Counts are declarations in the Lean files: a theorem or a lemma at the start of a line. Same rule on both sides.</text>
-<text x="60" y="126" font-size="19" font-weight="normal" fill="#596069" text-anchor="start">Physics in Lean counted 4 Dec 2026, all 61 libraries on main. Physlib main counted 2 Dec 2026.</text>
-<text x="60" y="190" font-size="26" font-weight="bold" fill="#16191f" text-anchor="start">Panel one: theorems and lemmas counted</text>
-<text x="60" y="238" font-size="22" font-weight="bold" fill="#16191f" text-anchor="start">Physlib main</text>
-<rect x="60" y="252" width="67" height="54" fill="#2f6f4e"/>
-<rect x="127.45507479168758" y="252" width="1413" height="54" fill="#9fc5ae"/>
-<text x="60" y="338" font-size="20" font-weight="normal" fill="#26303a" text-anchor="start">9,961 total: 454 theorems and 9,507 lemmas. Physlib states most results as lemmas.</text>
-<text x="60" y="388" font-size="22" font-weight="bold" fill="#16191f" text-anchor="start">Physics in Lean</text>
-<rect x="60" y="402" width="230" height="54" fill="#1f4e79"/>
-<rect x="290.14958337516316" y="402" width="7" height="54" fill="#a9c6de"/>
-<text x="60" y="488" font-size="20" font-weight="normal" fill="#26303a" text-anchor="start">1,594 total: 1,549 theorems and 45 lemmas. All 45 lemmas sit in the floor library. 61 libraries, 159 files, 37,077 lines.</text>
-<text x="60" y="545" font-size="20" font-weight="normal" fill="#596069" text-anchor="start">Physlib main holds about 6 times the counted results. Dark: theorems. Light: lemmas.</text>
-<text x="60" y="625" font-size="26" font-weight="bold" fill="#16191f" text-anchor="start">Panel two: the gap, what neither library covers</text>
-<text x="60" y="660" font-size="19" font-weight="normal" fill="#26303a" text-anchor="start">The 678 OpenRSI-Physics Commons problems, sorted by who covers them.</text>
-<rect x="60" y="690" width="823" height="64" fill="#2f6f4e"/>
-<rect x="882.9498525073747" y="690" width="657" height="64" fill="#c0392b"/>
-<text x="60" y="790" font-size="20" font-weight="normal" fill="#26303a" text-anchor="start">Covered by Physics in Lean or Physlib: 377 problems</text>
-<text x="60" y="822" font-size="20" font-weight="normal" fill="#26303a" text-anchor="start">Covered by neither: 301 problems. No library has started these. Covers means stated, never solved.</text>
-<text x="60" y="868" font-size="20" font-weight="normal" fill="#596069" text-anchor="start">On the 50 bench problems the neither set is empty. The open gap sits in this wider Commons set.</text>
-<text x="60" y="914" font-size="20" font-weight="normal" fill="#596069" text-anchor="start">At the Wave 2 rate of 5 to 7 problems per new library, the 301 would take about 45 to 60 new libraries.</text>
-<text x="60" y="1010" font-size="20" font-weight="normal" fill="#26303a" text-anchor="start">Depth, as an estimate, for the 37 topic gap libraries:</text>
-<text x="60" y="1042" font-size="20" font-weight="normal" fill="#26303a" text-anchor="start">About 3,300 more theorems and lemmas would give solid depth, about 100 per gap library.</text>
-<text x="60" y="1074" font-size="20" font-weight="normal" fill="#26303a" text-anchor="start">About 18,000 more would match Physlib scale, about 500 per gap library. These two lines are estimates, not counts.</text>
-<text x="60" y="1140" font-size="17" font-weight="normal" fill="#596069" text-anchor="start">Sources: theorem-depth-counts-2026-12-04.md for Physics in Lean; Physlib main clone, 2 Dec 2026; OpenRSI-Physics Commons, 678 problems.</text>
+<text x="60" y="64" font-size="34" font-weight="bold" fill="#16191f">Theorems and lemmas: Physics in Lean, Physlib, and the gap</text>
+<rect x="60" y="92" width="18" height="18" fill="#1e7a5c"/>
+<text x="88" y="108" font-size="20" fill="#16191f">Physics in Lean</text>
+<rect x="330" y="92" width="18" height="18" fill="#4a6fa5"/>
+<text x="358" y="108" font-size="20" fill="#16191f">Physlib</text>
+<rect x="490" y="92" width="18" height="18" fill="#d9be8c"/>
+<text x="518" y="108" font-size="20" fill="#16191f">Neither covers (the gap)</text>
+<path d="M 402.6 220.0 A 250 250 0 0 1 588.9 306.2" fill="none" stroke="#1e7a5c" stroke-width="110"/>
+<path d="M 592.2 310.2 A 250 250 0 1 1 397.4 220.0" fill="none" stroke="#4a6fa5" stroke-width="110"/>
+<text x="400" y="460" font-size="36" font-weight="bold" fill="#16191f" text-anchor="middle">11,555</text>
+<text x="400" y="500" font-size="20" fill="#596069" text-anchor="middle">theorems and lemmas</text>
+<text x="400" y="790" font-size="24" font-weight="bold" fill="#16191f" text-anchor="middle">Counted results</text>
+<rect x="150" y="822" width="14" height="14" fill="#1e7a5c"/><text x="174" y="835" font-size="19" fill="#16191f">Physics in Lean: 1,594 (1,549 theorems, 45 lemmas)</text>
+<rect x="150" y="856" width="14" height="14" fill="#4a6fa5"/><text x="174" y="869" font-size="19" fill="#16191f">Physlib: 9,961 (454 theorems, 9,507 lemmas)</text>
+<path d="M 1242.6 220.0 A 250 250 0 0 1 1321.6 233.7" fill="none" stroke="#1e7a5c" stroke-width="110"/>
+<path d="M 1326.5 235.4 A 250 250 0 0 1 1156.2 705.5" fill="none" stroke="#4a6fa5" stroke-width="110"/>
+<path d="M 1151.3 703.7 A 250 250 0 0 1 1237.4 220.0" fill="none" stroke="#d9be8c" stroke-width="110"/>
+<text x="1240" y="460" font-size="36" font-weight="bold" fill="#16191f" text-anchor="middle">678</text>
+<text x="1240" y="500" font-size="20" fill="#596069" text-anchor="middle">Commons problems</text>
+<text x="1240" y="790" font-size="24" font-weight="bold" fill="#16191f" text-anchor="middle">The gap: what neither covers</text>
+<rect x="1010" y="822" width="14" height="14" fill="#1e7a5c"/><text x="1034" y="835" font-size="19" fill="#16191f">Physics in Lean covers: 37</text>
+<rect x="1010" y="856" width="14" height="14" fill="#4a6fa5"/><text x="1034" y="869" font-size="19" fill="#16191f">Physlib covers: 340</text>
+<rect x="1010" y="890" width="14" height="14" fill="#d9be8c"/><text x="1034" y="903" font-size="19" fill="#16191f">Neither covers: 301</text>
+<text x="60" y="1020" font-size="16" fill="#596069">Counts: Physics in Lean, all 61 libraries on main, 4 Dec 2026. Physlib main, 2 Dec 2026. Commons: OpenRSI-Physics, 678 problems. Covers means stated, never solved.</text>
 </svg>
