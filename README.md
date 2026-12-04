@@ -107,6 +107,16 @@ Baseline: Mathlib v4.36.0. Signature lock: (p, q) = (pluses, minuses); Lorentzia
 | [lean-conformal-field-theory](https://github.com/richardsondx/lean-conformal-field-theory) | Conformal field theory: recorded minimal model central charge, Kac weight numerator, Virasoro coefficient, central term | Tier 1 pilot done, 2 Dec 2026. 9 theorems, 4 statements. States VirasoroStatement, MinimalModelStatement, ModularBootstrapStatement, and ConformalWindowStatement, PC-000183. |
 | [lean-optics-photonics](https://github.com/richardsondx/lean-optics-photonics) | Optics and photonics, the depth layer: recorded Kerr index shift, second harmonic intensity, photonic gap midgap, band edge ratio | Tier 1 pilot done, 2 Dec 2026. 10 theorems, 4 statements. States PhotonicGapStatement, PC-000380, TopologicalPhotonicsStatement, PC-000407, NonlinearOpticsStatement, and StrongFieldStatement. |
 | [lean-quantum-gravity](https://github.com/richardsondx/lean-quantum-gravity) | Quantum gravity and holography: recorded entropy bound, horizon area scale, entropy density, Page fraction | Tier 1 pilot done, 2 Dec 2026. 10 theorems, 4 statements. States HolographicEntropyStatement, PC-000038, HolographicEntropyConeStatement, the bench task hec-7party, EntropyRayStatement, the bench task rep-p3-holographic-6party-v2, and BlackHoleInformationStatement, PC-000005. |
+| [lean-foam-cluster-optimization](https://github.com/richardsondx/lean-foam-cluster-optimization) | Foam cluster optimization and the Kelvin foam problem | Tier 1 pilot done, 2 Dec 2026. 11 theorems, 2 statements. |
+| [lean-jammed-packings](https://github.com/richardsondx/lean-jammed-packings) | Jammed packings | Tier 1 pilot done, 2 Dec 2026. 11 theorems, 1 statement. |
+| [lean-kuramoto-networks](https://github.com/richardsondx/lean-kuramoto-networks) | Kuramoto networks | Tier 1 pilot done, 2 Dec 2026. 10 theorems, 1 statement. |
+| [lean-bernasconi-model](https://github.com/richardsondx/lean-bernasconi-model) | The Bernasconi model | Tier 1 pilot done, 2 Dec 2026. 10 theorems, 1 statement. |
+| [lean-permanental-dominance](https://github.com/richardsondx/lean-permanental-dominance) | Permanental dominance | Tier 1 pilot done, 2 Dec 2026. 10 theorems, 1 statement. |
+| [lean-henon-heiles](https://github.com/richardsondx/lean-henon-heiles) | Henon-Heiles chaos | Tier 1 pilot done, 2 Dec 2026. 11 theorems, 1 statement. |
+| [lean-spectral-shape-optimization](https://github.com/richardsondx/lean-spectral-shape-optimization) | Spectral shape optimization and Dirichlet eigenvalue shapes | Tier 1 pilot done, 2 Dec 2026. 11 theorems, 1 statement. |
+| [lean-stellarator-coils](https://github.com/richardsondx/lean-stellarator-coils) | Stellarator coils | Tier 1 pilot done, 2 Dec 2026. 10 theorems, 1 statement. |
+| [lean-elastic-stars](https://github.com/richardsondx/lean-elastic-stars) | Elastic stars | Tier 1 pilot done, 2 Dec 2026. 9 theorems, 1 statement. |
+| [lean-quantum-recovery](https://github.com/richardsondx/lean-quantum-recovery) | Quantum recovery and the fidelity task | Tier 1 pilot done, 2 Dec 2026. 10 theorems, 1 statement. |
 
 "Map" means a list of gaps. It is a plan, with no proof attached. "Statement" means a Lean statement file. It proves no result on its own. "Judge pass agreed" means an independent check of the files agreed with the claim.
 
@@ -250,7 +260,7 @@ To cite the program, use:
 }
 ```
 
-Cite the hub for the program. Cite one library repo for one library. The BibTeX blocks for each library sit in CITING-BLOCKS.md in this repo.
+Cite the hub for the program. Cite one library repo for one library.
 
 ## Author
 
